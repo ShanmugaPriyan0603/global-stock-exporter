@@ -1,0 +1,88 @@
+# =============================================================================
+# GLOBAL STOCK DATA EXPORTER - SAMPLE COMPANIES
+# =============================================================================
+#
+# Add your stock symbols below (one per line).
+# Lines starting with # are treated as comments.
+#
+# The auto-detect feature will identify currency based on exchange suffix:
+#   .NS / .BO  → Indian stocks (INR)
+#   .L         → London stocks (GBP)
+#   .DE / .PA  → European stocks (EUR)
+#   .T         → Canadian stocks (CAD)
+#   .AX        → Australian stocks (AUD)
+#   .JP        → Japanese stocks (JPY)
+#   (none)     → US stocks (USD)
+#
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# US STOCKS (NYSE / NASDAQ) - No suffix needed
+# -----------------------------------------------------------------------------
+AAPL
+MSFT
+GOOGL
+AMZN
+NVDA
+META
+TSLA
+JPM
+V
+WMT
+
+# -----------------------------------------------------------------------------
+# INDIAN STOCKS (NSE / BSE) - Use .NS or .BO suffix
+# -----------------------------------------------------------------------------
+RELIANCE.NS
+TCS.NS
+INFY.NS
+HDFCBANK.NS
+ICICIBANK.NS
+SBIN.NS
+BHARTIARTL.NS
+ITC.NS
+WIPRO.NS
+TATAMOTORS.NS
+
+# -----------------------------------------------------------------------------
+# UK STOCKS (London Stock Exchange) - Use .L suffix
+# -----------------------------------------------------------------------------
+BP.L
+HSBA.L
+SHEL.L
+AZN.L
+ULVR.L
+GSK.L
+DGE.L
+RIO.L
+
+# -----------------------------------------------------------------------------
+# EUROPEAN STOCKS - Use .DE (Germany), .PA (Paris), etc.
+# -----------------------------------------------------------------------------
+SAP.DE
+SIE.DE
+VOW3.DE
+MC.PA
+OR.PA
+SAN.MC
+
+# -----------------------------------------------------------------------------
+# JAPANESE STOCKS - Use .JP suffix
+# -----------------------------------------------------------------------------
+7203.JP
+9984.JP
+6758.JP
+
+# -----------------------------------------------------------------------------
+# CANADIAN STOCKS - Use .T suffix
+# -----------------------------------------------------------------------------
+RY.TO
+TD.TO
+CNR.TO
+
+# -----------------------------------------------------------------------------
+# AUSTRALIAN STOCKS - Use .AX suffix
+# -----------------------------------------------------------------------------
+BHP.AX
+CBA.AX
+CSL.AX

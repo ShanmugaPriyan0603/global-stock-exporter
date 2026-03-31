@@ -1,0 +1,16 @@
+{
+  "default_currency": "USD",
+  "auto_detect_currency": true,
+  "output_directory": "output_data",
+  "input_file": "input_data/companies.txt",
+  "date_range": "1y",
+  "include_sheets": {
+    "basic": true,
+    "income_annual": true,
+    "income_quarterly": true,
+    "balance_annual": true,
+    "balance_quarterly": true,
+    "cashflow_annual": true,
+    "price_data": true
+  }
+}
